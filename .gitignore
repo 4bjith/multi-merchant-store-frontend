@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+#unwanted files
+.env.local
+AGENTS.md
+CLAUDE.md
