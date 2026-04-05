@@ -1,0 +1,10 @@
+//------Interfaces------
+
+export interface Product {
+    _id: string;
+    title: string;
+    price: number;
+    stock: number;
+    images: string[];
+    storeId: any;
+}
